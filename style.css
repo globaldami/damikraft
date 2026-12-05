@@ -333,8 +333,7 @@ section {
 
 .icon-hero:hover,
 .icon-arrow:hover {
-  filter: invert(52%) sepia(93%) saturate(4630%) hue-rotate(251deg)
-    brightness(99%) contrast(88%);
+  filter: invert(69%) sepia(19%) saturate(5741%) hue-rotate(338deg) brightness(100%) contrast(93%);
 }
 
 .icon-arrow {

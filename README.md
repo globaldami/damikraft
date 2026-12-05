@@ -4,7 +4,7 @@ I built my portfolio website from scratch and I used pure CSS to make it respons
 
 ## Deployment
 
-Link: https://globaldami.github.io/myportfolio/
+Link: https://globaldami.github.io/damikraft/
 
 ![myportfolio](./capture.webp)
 

@@ -1,29 +1,33 @@
+
 <!doctype html>
 <html lang="en">
   <head>
-        <meta charset="UTF-8" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <meta name="author" content="Oluwasegun Idowu" />
 
     <meta
       name="keywords"
-      content="Oluwasegun Idowu, Mechanical Engineer, Mechanical Engineering Graduate, CAD Design, Mechanical Design, 3D Modelling, Engineering Projects, Engineering Technology, Product Design, Engineering Portfolio"
+      content="Oluwasegun Idowu, Mechanical Design Engineer, Mechanical Engineering, CAD Design, 3D Modelling, Mechanical Design, Engineering Projects, Product Design, Technical Drawing, Engineering Innovation"
     />
 
     <meta
       name="description"
-      content="Oluwasegun Idowu is a Mechanical Engineering Graduate passionate about CAD, mechanical design, engineering innovation, and technology. Explore his engineering projects, technical skills, and portfolio."
+      content="Oluwasegun Idowu is a Mechanical Engineering Graduate and aspiring Mechanical Design Engineer passionate about CAD, mechanical design, engineering innovation, and technology. Explore his projects, technical skills, and portfolio."
     />
 
     <meta name="theme-color" content="#ffffff" />
 
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Oluwasegun Idowu | Mechanical Engineering Portfolio" />
+    <meta
+      property="og:title"
+      content="Oluwasegun Idowu | Mechanical Design Engineer"
+    />
     <meta
       property="og:description"
-      content="Mechanical Engineering Graduate passionate about CAD, mechanical design, technology, and turning engineering ideas into practical solutions."
+      content="Explore my mechanical engineering portfolio, CAD designs, engineering projects, and innovative design solutions."
     />
     <meta property="og:image" content="./assets/profile-pic.webp" />
 
@@ -31,31 +35,37 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Oluwasegun Idowu | Mechanical Engineering Portfolio"
+      content="Oluwasegun Idowu | Mechanical Design Engineer"
     />
     <meta
       name="twitter:description"
-      content="Explore my mechanical engineering projects, CAD designs, technical skills, and innovative solutions."
+      content="Mechanical Engineering Graduate passionate about CAD, mechanical design, engineering innovation, and technology."
     />
 
-    <title>Oluwasegun Idowu | Mechanical Engineering Portfolio</title>
+    <title>Oluwasegun Idowu | Mechanical Design Engineer</title>
+
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
     />
+
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.ico" />
   </head>
 
   <body id="top">
+
     <!-- DESKTOP NAV -->
     <nav id="desktop-nav">
       <a href="index.html">
-        <div class="logo">GlobalDami</div>
+        <div class="logo">Oluwasegun Idowu</div>
       </a>
+
       <div class="nav-right">
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
@@ -67,36 +77,44 @@
               href="https://medium.com/@globaldami"
               target="_blank"
               rel="noopener noreferrer"
-              >Blog</a
-            >
+            >Blog</a>
           </li>
         </ul>
+
         <button
           class="theme-toggle"
           onclick="toggleTheme()"
           aria-label="Toggle theme"
         >
-          <div class="toggle-track"><span class="toggle-thumb"></span></div>
+          <div class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </div>
         </button>
       </div>
     </nav>
 
+
     <!-- HAMBURGER NAV -->
     <nav id="hamburger-nav">
-      <div class="logo">GlobalDami</div>
+      <div class="logo">Oluwasegun Idowu</div>
+
       <div class="hamburger-menu">
         <button
           class="theme-toggle"
           onclick="toggleTheme()"
           aria-label="Toggle theme"
         >
-          <div class="toggle-track"><span class="toggle-thumb"></span></div>
+          <div class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </div>
         </button>
+
         <div class="hamburger-icon" onclick="toggleMenu()">
           <span></span>
           <span></span>
           <span></span>
         </div>
+
         <div class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
@@ -108,30 +126,43 @@
               target="_blank"
               rel="noopener noreferrer"
               onclick="toggleMenu()"
-              >Blog</a
-            >
+            >Blog</a>
           </li>
         </div>
       </div>
     </nav>
 
+
     <!-- HERO SECTION -->
     <section id="hero">
+
       <div class="section_pic-container">
         <img
           src="./assets/profile-pic.webp"
-          alt="GlobalDami - Software Engineer Avatar"
+          alt="Oluwasegun Idowu - Mechanical Design Engineer"
           class="avatar"
         />
       </div>
+
       <div class="section_text">
         <p class="section_text_p1">Hello, I'm</p>
-        <h1 class="title"><span id="element"></span></h1>
-        <p class="section_text_p2">Software Engineer</p>
+
+        <h1 class="title">
+          <span id="element"></span>
+        </h1>
+
+        <p class="section_text_p2">
+          Mechanical Design Engineer
+        </p>
+
         <div class="btn-container">
-          <button class="btn btn-color-1" onclick="location.href = '#contact'">
+          <button
+            class="btn btn-color-1"
+            onclick="location.href = '#contact'"
+          >
             Contact Info
           </button>
+
           <button
             class="btn btn-color-2"
             onclick="window.open('./assets/Resume-Oluwasegun-Idowu.pdf')"
@@ -139,15 +170,15 @@
             Download CV
           </button>
         </div>
+
         <div id="socials-container">
           <img
             src="./assets/linkedin.png"
             alt="My LinkedIn profile"
             class="icon-hero"
-            onclick="
-              window.open('https://linkedin.com/in/oluwasegunidowu', '_blank')
-            "
+            onclick="window.open('https://linkedin.com/in/oluwasegunidowu', '_blank')"
           />
+
           <img
             src="./assets/github.png"
             alt="My GitHub profile"
@@ -156,256 +187,280 @@
           />
         </div>
       </div>
+
       <img
         src="./assets/arrow.png"
         alt="Arrow icon"
         class="icon-arrow arrow"
         onclick="location.href = '#about'"
       />
+
     </section>
+
 
     <!-- ABOUT SECTION -->
     <section id="about" class="fade-section hidden">
+
       <p class="section_text_p1">Get To Know More</p>
+
       <h1 class="title">About Me</h1>
+
       <div class="section-container">
+
         <div class="section_pic-container">
           <img
             src="./assets/about-pic.webp"
-            alt="GlobalDami - Software Engineer Portrait"
+            alt="Oluwasegun Idowu - Mechanical Engineering"
             class="about-pic"
             loading="lazy"
           />
         </div>
+
         <div class="about-details-container">
           <div class="about-me">
             <p>
-              Hello, I’m Oluwasegun—most people call me Dami.
+              Hello, I'm Oluwasegun—most people call me Dami.
+
               <br /><br />
-              I’m a value-driven Software Engineer based in Lagos, passionate
-              about continuous learning and building meaningful digital
-              solutions. I specialize in transforming ideas into functional,
-              user-focused web applications—combining strategy, design, and
-              development to drive engagement and business growth.
+
+              I am a Mechanical Engineering Graduate with a strong interest
+              in mechanical design, computer-aided design (CAD), and
+              engineering innovation. I enjoy exploring how engineering
+              concepts can be transformed into practical and functional
+              solutions through thoughtful design and problem-solving.
+
               <br /><br />
-              I’m constantly exploring new tools, technologies, and insights
-              that expand my thinking and sharpen my skillset.
+
+              My interests include mechanical component design, 3D modelling,
+              technical drawing, product development, and the application
+              of technology in modern engineering.
+
               <br /><br />
-              Beyond coding, I create tech-focused content on my social media
-              platforms and
-              <a
-                onclick="
-                  window.open('https://medium.com/@globaldami', '_blank')
-                "
-                class="custom-link"
-                >blog
-              </a>
-              , breaking down design and development concepts to make them
-              simple and accessible for others.
+
+              I am passionate about continuous learning, developing my
+              technical capabilities, and exploring new engineering tools
+              and technologies that improve design processes and
+              engineering solutions.
+
+              <br /><br />
+
+              Beyond engineering, I have an interest in technology and
+              digital innovation, which continues to broaden my perspective
+              on how different disciplines can work together to solve
+              real-world problems.
             </p>
           </div>
         </div>
       </div>
+
       <img
         src="./assets/arrow.png"
         alt="Arrow icon"
         class="icon-arrow arrow"
         onclick="location.href = '#experience'"
       />
+
     </section>
+
 
     <!-- EXPERIENCE SECTION -->
     <section id="experience" class="fade-section hidden">
+
       <p class="section_text_p1">Explore My</p>
-      <h1 class="title">Experience</h1>
+
+      <h1 class="title">Experience & Education</h1>
 
       <div class="experience-details-container">
-        <!-- Work Experience -->
+
+        <!-- Professional Experience -->
         <div class="exp-block">
-          <h2 class="exp-section-title">Work Experience</h2>
+
+          <h2 class="exp-section-title">
+            Additional Professional Experience
+          </h2>
 
           <div class="exp-item">
             <div class="exp-avatar">F</div>
+
             <div class="exp-info">
               <div class="exp-role-row">
                 <h3 class="exp-role">Full-Stack Developer</h3>
                 <span class="exp-date">Oct. 2025 – Present</span>
               </div>
+
               <p class="exp-sub">Freelancer</p>
             </div>
           </div>
-          
-          <!--
-          <div class="exp-item">
-            <div class="exp-avatar">D</div>
-            <div class="exp-info">
-              <div class="exp-role-row">
-                <h3 class="exp-role">Store Manager</h3>
-                <span class="exp-date">Dec. 2021 – Feb. 2025</span>
-              </div>
-              <p class="exp-sub">Debron Mart Limited</p>
-            </div>
-          </div>
 
-          <div class="exp-item">
-            <div class="exp-avatar">R</div>
-            <div class="exp-info">
-              <div class="exp-role-row">
-                <h3 class="exp-role">Social Media Manager</h3>
-                <span class="exp-date">Sep. 2021 – Feb. 2022</span>
-              </div>
-              <p class="exp-sub">Rishcon Digital Agency</p>
-            </div>
-          </div>
-
-          <div class="exp-item">
-            <div class="exp-avatar">R</div>
-            <div class="exp-info">
-              <div class="exp-role-row">
-                <h3 class="exp-role">Brand Designer & Founder</h3>
-                <span class="exp-date">Nov. 2020 – Aug. 2021</span>
-              </div>
-              <p class="exp-sub">Royaluxe Prints</p>
-            </div>
-          </div>
-          -->
-          
         </div>
+
 
         <!-- Education -->
         <div class="exp-block">
+
           <h2 class="exp-section-title">Education</h2>
+
           <div class="exp-item">
+
             <div class="exp-avatar edu">
               <img
                 src="./assets/education.png"
-                alt="LASU"
+                alt="Lagos State University"
                 class="exp-avatar-img"
                 loading="lazy"
               />
             </div>
+
             <div class="exp-info">
               <div class="exp-role-row">
+
                 <h3 class="exp-role">
                   Bachelor of Science in Mechanical Engineering
                 </h3>
+
                 <span class="exp-date">Oct. 2025</span>
+
               </div>
+
               <p class="exp-sub">Lagos State University</p>
             </div>
+
           </div>
         </div>
 
-        <!-- Tech Stack & Design Tools -->
+
+        <!-- Engineering Skills & Design Tools -->
         <div class="about-containers">
+
           <div class="details-container">
-            <h2 class="experience-sub-title">Tech Stack</h2>
+
+            <h2 class="experience-sub-title">
+              Engineering Skills
+            </h2>
+
             <div class="article-container">
+
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="checkmark"
+                  alt="Engineering skill"
                   class="icon-experience"
                   loading="lazy"
                 />
                 <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
+                  <h3>CAD Design</h3>
+                  <p>Area of Interest</p>
                 </div>
               </article>
+
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="checkmark"
+                  alt="Engineering skill"
                   class="icon-experience"
                   loading="lazy"
                 />
                 <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
+                  <h3>3D Modelling</h3>
+                  <p>Area of Interest</p>
                 </div>
               </article>
+
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="checkmark"
+                  alt="Engineering skill"
                   class="icon-experience"
                   loading="lazy"
                 />
                 <div>
-                  <h3>JavaScript</h3>
-                  <p>Experienced</p>
+                  <h3>Mechanical Design</h3>
+                  <p>Area of Interest</p>
                 </div>
               </article>
+
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="checkmark"
+                  alt="Engineering skill"
                   class="icon-experience"
                   loading="lazy"
                 />
                 <div>
-                  <h3>React</h3>
-                  <p>Experienced</p>
+                  <h3>Technical Drawing</h3>
+                  <p>Area of Interest</p>
                 </div>
               </article>
+
             </div>
           </div>
 
+
           <div class="details-container">
-            <h2 class="experience-sub-title">Design Tools</h2>
+
+            <h2 class="experience-sub-title">
+              Design & Technical Tools
+            </h2>
+
             <div class="article-container">
+
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="checkmark"
+                  alt="Design tool"
                   class="icon-experience"
                   loading="lazy"
                 />
                 <div>
-                  <h3>Pen & Paper</h3>
-                  <p>Experienced</p>
+                  <h3>CAD Software</h3>
+                  <p>Add Software Name</p>
                 </div>
               </article>
+
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="checkmark"
+                  alt="Design tool"
                   class="icon-experience"
                   loading="lazy"
                 />
                 <div>
-                  <h3>Figma</h3>
-                  <p>Intermediate</p>
+                  <h3>3D Design Tools</h3>
+                  <p>Add Software Name</p>
                 </div>
               </article>
+
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="checkmark"
+                  alt="Design tool"
                   class="icon-experience"
                   loading="lazy"
                 />
                 <div>
-                  <h3>CorelDraw</h3>
-                  <p>Experienced</p>
+                  <h3>Technical Documentation</h3>
+                  <p>Design Process</p>
                 </div>
               </article>
+
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="checkmark"
+                  alt="Design tool"
                   class="icon-experience"
                   loading="lazy"
                 />
                 <div>
-                  <h3>PhotoShop</h3>
-                  <p>Basic</p>
+                  <h3>Engineering Research</h3>
+                  <p>Technical Research</p>
                 </div>
               </article>
+
             </div>
           </div>
+
         </div>
+
       </div>
 
       <img
@@ -414,47 +469,58 @@
         class="icon-arrow arrow"
         onclick="location.href = '#projects'"
       />
+
     </section>
+
 
     <!-- PROJECTS SECTION -->
     <section id="projects" class="fade-section hidden">
-      <p class="section_text_p1">Browse My Recent</p>
+
+      <p class="section_text_p1">Explore My Work</p>
+
       <h1 class="title">Projects</h1>
+
       <div class="experience-details-container">
+
         <div class="about-containers">
+
+
+          <!-- PROJECT ONE -->
           <div class="details-container color-container">
+
             <div class="project-img-wrapper">
               <img
                 src="./assets/project-1.webp"
-                alt="Project 1"
+                alt="StackTribe Academy project"
                 class="project-img"
                 loading="lazy"
               />
             </div>
+
             <div class="project-content">
+
               <h2 class="experience-sub-title project-title">
                 StackTribe Academy
               </h2>
+
               <p class="project-description">
-                StackTribe Academy is a digital solution for Nigerian Private
-                Schools; to enable parents access their children results, make
-                secure payments, and manage school activities — all in one
-                place.
+                StackTribe Academy is a digital solution developed for
+                Nigerian private schools. It enables parents to access
+                their children's results, make secure payments, and
+                manage school activities through one platform.
               </p>
+
               <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Technology</span>
+                <span class="project-tag">Innovation</span>
+                <span class="project-tag">Digital Solutions</span>
               </div>
+
               <div class="btn-container">
+
                 <button
                   class="btn btn-color-1 project-btn"
-                  onclick="
-                    window.open(
-                      'https://globaldami.github.io/stacktribe-academy-demo/',
-                      '_blank',
-                    )
-                  "
+                  onclick="window.open('https://globaldami.github.io/stacktribe-academy-demo/', '_blank')"
                 >
                   <img
                     src="./assets/website.png"
@@ -463,14 +529,10 @@
                   />
                   Website
                 </button>
+
                 <button
                   class="btn btn-color-2 project-btn"
-                  onclick="
-                    window.open(
-                      'https://github.com/globaldami/stacktribe-academy-demo',
-                      '_blank',
-                    )
-                  "
+                  onclick="window.open('https://github.com/globaldami/stacktribe-academy-demo', '_blank')"
                 >
                   <img
                     src="./assets/github.png"
@@ -479,31 +541,44 @@
                   />
                   Source
                 </button>
+
               </div>
             </div>
           </div>
 
+
+          <!-- PROJECT TWO -->
           <div class="details-container color-container">
+
             <div class="project-img-wrapper">
               <img
                 src="./assets/project-2.webp"
-                alt="Project 2"
+                alt="Additional project"
                 class="project-img"
                 loading="lazy"
               />
             </div>
+
             <div class="project-content">
-              <h2 class="experience-sub-title project-title">Project Two</h2>
+
+              <h2 class="experience-sub-title project-title">
+                Engineering Design Project
+              </h2>
+
               <p class="project-description">
-                A brief description of what this project does, the problem it
-                solves, and any notable achievements or impact.
+                Add a description of your mechanical engineering project
+                here. Highlight the engineering problem, design approach,
+                tools used, design process, and the final solution.
               </p>
+
               <div class="project-tags">
-                <span class="project-tag">React</span>
-                <span class="project-tag">Node.js</span>
-                <span class="project-tag">MongoDB</span>
+                <span class="project-tag">CAD Design</span>
+                <span class="project-tag">3D Modelling</span>
+                <span class="project-tag">Mechanical Design</span>
               </div>
+
               <div class="btn-container">
+
                 <button
                   class="btn btn-color-1 project-btn"
                   onclick="window.open('https://yoursite.com', '_blank')"
@@ -515,11 +590,10 @@
                   />
                   Website
                 </button>
+
                 <button
                   class="btn btn-color-2 project-btn"
-                  onclick="
-                    window.open('https://github.com/globaldami', '_blank')
-                  "
+                  onclick="window.open('https://github.com/globaldami', '_blank')"
                 >
                   <img
                     src="./assets/github.png"
@@ -528,43 +602,48 @@
                   />
                   Source
                 </button>
+
               </div>
             </div>
           </div>
 
+
+          <!-- PROJECT THREE -->
           <div class="details-container color-container">
+
             <div class="project-img-wrapper">
               <img
                 src="./assets/project-3.webp"
-                alt="Bankist Website"
+                alt="Engineering design project"
                 class="project-img"
                 loading="lazy"
               />
             </div>
+
             <div class="project-content">
+
               <h2 class="experience-sub-title project-title">
-                Bankist Website
+                Mechanical Design Project
               </h2>
+
               <p class="project-description">
-                Bankist is a minimalist online banking app built with HTML, CSS,
-                and vanilla JavaScript. It simulates real-world banking — users
-                can log in with a PIN, view transactions, transfer money,
-                request loans, and close accounts.
+                Add details of another engineering project here.
+                Showcase your design concepts, technical drawings,
+                modelling process, engineering considerations, and
+                final outcome.
               </p>
+
               <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Mechanical Engineering</span>
+                <span class="project-tag">Product Design</span>
+                <span class="project-tag">Engineering</span>
               </div>
+
               <div class="btn-container">
+
                 <button
                   class="btn btn-color-1 project-btn"
-                  onclick="
-                    window.open(
-                      'https://globaldami.github.io/bankist/',
-                      '_blank',
-                    )
-                  "
+                  onclick="window.open('https://yoursite.com', '_blank')"
                 >
                   <img
                     src="./assets/website.png"
@@ -573,14 +652,10 @@
                   />
                   Website
                 </button>
+
                 <button
                   class="btn btn-color-2 project-btn"
-                  onclick="
-                    window.open(
-                      'https://github.com/globaldami/bankist',
-                      '_blank',
-                    )
-                  "
+                  onclick="window.open('https://github.com/globaldami', '_blank')"
                 >
                   <img
                     src="./assets/github.png"
@@ -589,24 +664,33 @@
                   />
                   Source
                 </button>
+
               </div>
             </div>
           </div>
+
         </div>
       </div>
+
       <img
         src="./assets/arrow.png"
         alt="Arrow icon"
         class="icon-arrow arrow"
         onclick="location.href = '#contact'"
       />
+
     </section>
+
 
     <!-- CONTACT SECTION -->
     <section id="contact">
-      <p class="section_text_p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
+
+      <p class="section_text_p1">Have a Project or Opportunity?</p>
+
+      <h1 class="title">Get In Touch</h1>
+
       <div class="contact-info-upper-container">
+
         <div class="contact-info-container">
           <img
             src="./assets/email.png"
@@ -614,12 +698,16 @@
             class="icon-contact"
             loading="lazy"
           />
+
           <p>
-            <a href="mailto:oluwasegun.d.idowu@gmail.com" class="custom-link"
-              >oluwasegun.d.idowu@gmail.com</a
-            >
+            <a
+              href="mailto:oluwasegun.d.idowu@gmail.com"
+              class="custom-link"
+            >oluwasegun.d.idowu@gmail.com</a>
           </p>
         </div>
+
+
         <div class="contact-info-container">
           <img
             src="./assets/linkedin.png"
@@ -627,50 +715,60 @@
             class="icon-contact"
             loading="lazy"
           />
+
           <p>
             <a
-              onclick="
-                window.open('https://linkedin.com/in/oluwasegunidowu', '_blank')
-              "
+              onclick="window.open('https://linkedin.com/in/oluwasegunidowu', '_blank')"
               class="custom-link"
-              >LinkedIn</a
-            >
+            >LinkedIn</a>
           </p>
         </div>
+
       </div>
+
     </section>
+
 
     <!-- FOOTER -->
     <footer>
+
       <nav>
         <div class="nav-links-container">
+
           <ul class="nav-links">
             <li><a href="#top">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
+
             <li>
               <a
                 href="https://medium.com/@globaldami"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Blog</a
-              >
+              >Blog</a>
             </li>
           </ul>
+
         </div>
       </nav>
+
       <p>
         &copy;
+
         <script>
           document.write(new Date().getFullYear());
         </script>
+
         Oluwasegun Idowu. All Rights Reserved.
       </p>
+
     </footer>
+
 
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
     <script src="script.js" defer></script>
+
   </body>
 </html>

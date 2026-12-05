@@ -70,10 +70,10 @@ a {
 }
 
 a:hover {
-  color: #b056ed;
+  color: #F58934;
   text-decoration: underline;
   text-underline-offset: 0.5rem;
-  text-decoration-color: #b056ed;
+  text-decoration-color: #F58934;
 }
 
 /* =====================
@@ -86,9 +86,9 @@ a:hover {
 }
 
 .custom-link:hover {
-  color: #b056ed;
+  color: #F58934;
   text-underline-offset: 0.5rem;
-  text-decoration-color: #b056ed;
+  text-decoration-color: #F58934;
 }
 
 /* =====================
@@ -174,10 +174,10 @@ nav {
 }
 
 .menu-links a:hover {
-  color: #b056ed;
+  color: #F58934;
   text-decoration: underline;
   text-underline-offset: 0.5rem;
-  text-decoration-color: #b056ed;
+  text-decoration-color: #F58934;
 }
 
 .menu-links li {
@@ -222,7 +222,7 @@ nav {
 }
 
 [data-theme="dark"] .toggle-track {
-  background-color: #b056ed;
+  background-color: #F58934;
 }
 
 .toggle-thumb {
@@ -410,9 +410,9 @@ section {
 
 .btn-color-1:hover,
 .btn-color-2:hover {
-  background-color: #b056ed;
+  background-color: #F58934;
   color: white !important;
-  border-color: #b056ed;
+  border-color: #F58934;
 }
 
 /* =====================
